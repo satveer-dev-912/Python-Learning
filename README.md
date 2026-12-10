@@ -34,6 +34,24 @@ Practical Work:
 - "python_syntax.py" – Basic Python syntax and variables
 - "notes.md" – Day 01 learning notes
 
+Day 02- Python Fundamentals
+
+Topics Covered:
+
+- Variables and Data Types
+- Type Casting in Python
+- 'input()' Function
+- 'print() Statement
+- Escape Sequences
+- Comments in Python
+- Various Python Operators
+
+Practical Work:
+
+- Created separate Python files for individual topics.
+- Practiced coding questions covering all the concepts.
+- Successfully solved practice questions independently.
+
 🛠️ Tools & Technologies
 
 - Python 3.12.5
