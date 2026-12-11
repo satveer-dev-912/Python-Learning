@@ -1,77 +1,115 @@
 🐍 Python Learning Journey
 
-Welcome to my Python Learning Journey!
+Welcome to my Python Learning Repository!
 
-I am a BCA student currently learning Python programming and building a strong foundation in software development.
+This repository documents my journey of learning Python programming, strengthening my programming fundamentals, and improving my problem-solving skills through consistent practice and hands-on coding.
 
-My long-term goal is to become an AI/ML Engineer and develop practical skills through consistent learning and hands-on coding.
+I will be regularly updating this repository with my learning progress, practice programs, and concepts as I move forward.
+
+---
 
 👨‍💻 About Me
 
-- 🎓 Pursuing Bachelor of Computer Applications (BCA)
-- 🐍 Currently learning Python Programming
-- 💻 Practicing programming through hands-on exercises
-- 🚀 Aspiring AI/ML Engineer
+I am a BCA student with an interest in programming and software development.
+
+I have previously learned C programming during my first semester, which helped me develop a foundation in programming logic, problem-solving, and understanding how programs work.
+
+Currently, I am learning Python and focusing on building strong programming fundamentals through practical implementation.
+
+---
 
 📚 Learning Source
 
-- CodeWithHarry – Python Programming Course
+- Course: Python Programming
+- Instructor: CodeWithHarry
+- Learning Approach: Recorded Lectures + Practical Coding + Problem Solving
 
-🗓️ Learning Progress
+---
 
-Day 01 – Introduction to Python
+📈 Learning Progress
+
+🗓️ Day 01 – Introduction to Python
 
 Topics Covered:
 
-- Introduction to Programming
-- Installing Python and VS Code
-- Writing My First Python Program
-- Understanding Python Syntax
+- Introduction to Python
+- Python installation and environment setup
+- Writing and executing the first Python program
+- Basic Python syntax
 
 Practical Work:
 
-- "first_program.py" – My first Python program
-- "python_syntax.py" – Basic Python syntax and variables
-- "notes.md" – Day 01 learning notes
+- Created and executed my first Python program.
+- Practiced basic Python syntax.
+- Set up my Python development environment.
 
-Day 02- Python Fundamentals
+Status: Completed ✅
+
+🗓️ Day 02 – Python Fundamentals
 
 Topics Covered:
 
 - Variables and Data Types
-- Type Casting in Python
-- 'input()' Function
-- 'print() Statement
+- Type Casting
+- User Input using "input()"
+- Output using "print()"
 - Escape Sequences
-- Comments in Python
-- Various Python Operators
+- Comments
+- Operators in Python
 
 Practical Work:
 
-- Created separate Python files for individual topics.
-- Practiced coding questions covering all the concepts.
-- Successfully solved practice questions independently.
+- Created separate Python files for different topics.
+- Practiced examples related to variables, data types, and operators.
+- Solved practice questions independently.
+
+Status: Completed ✅
+
+🗓️ Day 03 – Conditional Statements & Loops
+
+Topics Covered:
+
+- "if", "elif", and "else" statements
+- "match-case" statements
+- "for" loops
+- "while" loops
+- Infinite loops
+- "break" statement
+- "continue" statement
+- "pass" statement
+
+Practical Work:
+
+- Practiced conditional statements and decision-making problems.
+- Implemented different types of loops.
+- Solved loop-based programming questions.
+- Completed practice exercises from the course.
+- Explored simpler and more efficient approaches to solving problems.
+
+Status: Completed ✅
+
+---
 
 🛠️ Tools & Technologies
 
-- Python 3.12.5
-- Visual Studio Code
-- GitHub
+Tool| Purpose
+Python 3.12.5| Programming Language
+Visual Studio Code| Code Editor
+Git| Version Control
+GitHub| Project Hosting & Progress Tracking
+
+---
 
 🎯 My Goal
 
-To strengthen my programming fundamentals, solve practical problems, and gradually explore:
+My current focus is to strengthen my Python programming fundamentals, develop logical thinking, and gain practical coding experience by consistently writing programs and solving problems.
 
-1. Python Programming
-2. Data Structures and Algorithms
-3. Mathematics for AI/ML
-4. Data Science
-5. Machine Learning
-6. Deep Learning
-7. Artificial Intelligence
+I believe that consistency and hands-on practice are essential for becoming a better programmer.
 
-📈 Progress
+---
 
-This repository documents my learning journey, coding practice, and progress as I move towards becoming an AI/ML Engineer.
+🚀 Progress
+
+This repository will continue to grow as I learn new concepts, complete practice sets, and work on programming projects.
 
 One day at a time. One concept at a time. 🚀
