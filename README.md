@@ -16,7 +16,7 @@ This repository contains my learning notes, Python programs, coding exercises, a
 
 📚 Learning Progress
 
-1. Python Fundamentals
+Python Fundamentals
 
 - Variables and Data Types
 - Type Casting
@@ -25,14 +25,14 @@ This repository contains my learning notes, Python programs, coding exercises, a
 - Print Function
 - Operators
 
-2. Conditional Statements
+Conditional Statements
 
 - if Statements
 - if-else Statements
 - if-elif-else Statements
 - Nested Conditional Statements
 
-3. Loops
+Loops
 
 - for Loops
 - while Loops
@@ -40,7 +40,7 @@ This repository contains my learning notes, Python programs, coding exercises, a
 - continue Statement
 - pass Statement
 
-4. Strings
+Strings
 
 - Introduction to Strings
 - String Indexing and Slicing
@@ -49,7 +49,7 @@ This repository contains my learning notes, Python programs, coding exercises, a
 - String Formatting
 - String Manipulation
 
-5. Functions and Modules
+Functions and Modules
 
 - Defining and Calling Functions
 - Function Arguments
@@ -67,6 +67,7 @@ Along with theoretical learning, I focus on practical implementation.
 
 - Solving coding exercises independently.
 - Practicing questions after completing each topic.
+- Completed a comprehensive Python practice workbook containing 128 coding questions covering concepts learned so far.
 - Improving logical thinking through problem-solving.
 - Uploading programs and practice sets to GitHub.
 - Maintaining organized topic-wise Python files.
@@ -94,8 +95,6 @@ I believe in learning by doing. My approach is to understand concepts, implement
 - Machine Learning
 - Deep Learning
 - Artificial Intelligence
-
----
 
 This repository represents my continuous learning journey. Every program, practice set, and commit is another step towards becoming a skilled Python programmer and eventually an AI/ML Engineer.
 
